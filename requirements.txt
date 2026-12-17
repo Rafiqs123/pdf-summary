@@ -1,0 +1,3 @@
+ollama>=0.4
+pypdf>=4.0
+rich>=13.0
